@@ -101,6 +101,14 @@
                 "enabled": true,
                 "createdAt": "11/12/2026_22:29:26"
             }
+            {
+                "id": "TEST",
+                "matchType": "PREFIX",
+                "pattern": "+33950",
+                "label": "TEST 13/12/2026 23:38",
+                "enabled": true,
+                "createdAt": "13/12/2026_22:38:00"
+            }
         ]
     },
     "personalRules": []
