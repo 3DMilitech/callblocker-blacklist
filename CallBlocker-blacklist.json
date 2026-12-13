@@ -1,0 +1,107 @@
+{
+    "schemaVersion": 1,
+    "fileType": "BLACKLIST",
+    "updatedAt": "13/12/2026_23:25:28",
+    "arcep": {
+        "enabled": true,
+        "rules": [
+            {
+                "id": "arcep-33162",
+                "matchType": "PREFIX",
+                "pattern": "+33162",
+                "label": "ARCEP - Île-de-France",
+                "enabled": true,
+                "createdAt": "11/12/2026_22:29:26"
+            },
+            {
+                "id": "arcep-33163",
+                "matchType": "PREFIX",
+                "pattern": "+33163",
+                "label": "ARCEP - Île-de-France",
+                "enabled": true,
+                "createdAt": "11/12/2026_22:29:26"
+            },
+            {
+                "id": "arcep-33270",
+                "matchType": "PREFIX",
+                "pattern": "+33270",
+                "label": "ARCEP - Nord-Ouest",
+                "enabled": true,
+                "createdAt": "11/12/2026_22:29:26"
+            },
+            {
+                "id": "arcep-33271",
+                "matchType": "PREFIX",
+                "pattern": "+33271",
+                "label": "ARCEP - Nord-Ouest",
+                "enabled": true,
+                "createdAt": "11/12/2026_22:29:26"
+            },
+            {
+                "id": "arcep-33377",
+                "matchType": "PREFIX",
+                "pattern": "+33377",
+                "label": "ARCEP - Nord-Est",
+                "enabled": true,
+                "createdAt": "11/12/2026_22:29:26"
+            },
+            {
+                "id": "arcep-33378",
+                "matchType": "PREFIX",
+                "pattern": "+33378",
+                "label": "ARCEP - Nord-Est",
+                "enabled": true,
+                "createdAt": "11/12/2026_22:29:26"
+            },
+            {
+                "id": "arcep-33424",
+                "matchType": "PREFIX",
+                "pattern": "+33424",
+                "label": "ARCEP - Sud-Est",
+                "enabled": true,
+                "createdAt": "11/12/2026_22:29:26"
+            },
+            {
+                "id": "arcep-33425",
+                "matchType": "PREFIX",
+                "pattern": "+33425",
+                "label": "ARCEP - Sud-Est",
+                "enabled": true,
+                "createdAt": "11/12/2026_22:29:26"
+            },
+            {
+                "id": "arcep-33568",
+                "matchType": "PREFIX",
+                "pattern": "+33568",
+                "label": "ARCEP - Sud-Ouest",
+                "enabled": true,
+                "createdAt": "11/12/2026_22:29:26"
+            },
+            {
+                "id": "arcep-33569",
+                "matchType": "PREFIX",
+                "pattern": "+33569",
+                "label": "ARCEP - Sud-Ouest",
+                "enabled": true,
+                "createdAt": "11/12/2026_22:29:26"
+            },
+            {
+                "id": "arcep-33948",
+                "matchType": "PREFIX",
+                "pattern": "+33948",
+                "label": "ARCEP - National (non géographique)",
+                "enabled": true,
+                "createdAt": "11/12/2026_22:29:26"
+            },
+            {
+                "id": "arcep-33949",
+                "matchType": "PREFIX",
+                "pattern": "+33949",
+                "label": "ARCEP - National (non géographique)",
+                "enabled": true,
+                "createdAt": "11/12/2026_22:29:26"
+            }
+        ]
+    },
+    "personalRules": []
+}
